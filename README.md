@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/social.png" alt="FatalSmp — LifeSteal Minecraft Server banner" width="100%">
-</p>
-
 # FatalSmp — LifeSteal Minecraft Server
 
 A Paper 1.20.1 LifeSteal survival server with a shop, auctions and Bedrock players.
@@ -30,10 +26,6 @@ The server starts from a restart loop with Aikar's JVM flags. A small Python scr
 
 - Languages: Java, Python, YAML, Shell
 - Tools: Paper 1.20.1, Skript, Geyser, Floodgate, LuckPerms, ItemsAdder, DiscordSRV, ProtocolLib
-
-## Previews
-
-![FatalSmp preview](previews/cover.webp)
 
 ## Notes
 
